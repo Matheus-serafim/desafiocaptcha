@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CAPTCHA</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div id="verificacao1">
+      <input type="checkbox" name="inf" id="robo" />
+      <p>NÃO SOU UM ROBÔ</p>
+    </div>
+
+    <div id="verificacao2">
+      <p>TEM CERTEZA?</p>
+      <div id="botoes">
+        <button id="sim">ใช่</button>
+        <button id="nao">ไม่</button>
+      </div>
+    </div>
+
+    <div id="verificacao3">
+      <img src="assets/imagens/rgspato.png" alt="" />
+
+      <h2>_ATO</h2>
+
+      <div class="letras">
+        <button id="letraG">G</button>
+        <button id="letraR">R</button>
+        <button id="letraP">P</button>
+        <button id="letraS">S</button>
+      </div>
+    </div>
+
+    <div id="verificacao4">
+      <p>ÚLTIMA VERIFICAÇÃO</p>
+
+      <h3>
+        Qual civilização utilizava o mecanismo de Anticítera, um dispositivo
+        considerado um dos primeiros computadores analógicos conhecidos?
+      </h3>
+
+      <div id="respostas">
+        <button id="respostaTrue">Gregos</button>
+        <button id="respostaFalse">Egípcios</button>
+        <button id="respostaUndefined">Romanos</button>
+        <button id="respostaError">Persas</button>
+      </div>
+    </div>
+
+    <div id="mensagemErro">
+      <h2>Verificação falhou</h2>
+      <p>Você errou. Tente novamente.</p>
+    </div>
+
+    <div id="mensagemSucesso">
+      <h2>Verificação concluída</h2>
+      <p>Você foi identificado como humano.</p>
+    </div>
+
+    <div id="verificacaoFinal">
+      <img src="assets/imagens/ultimafoto.jpg" alt="Verificação concluída" />
+
+      <h2>HUMANO CONFIRMADO</h2>
+
+      <p>Você passou na verificação.</p>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
